@@ -28,7 +28,6 @@ public class FuzzyListGenerator {
       fuzzies.add(new Fuzzy("violet"));
     }
     fuzzies.add(new Fuzzy("gold"));
-
     Collections.shuffle(fuzzies);
     return fuzzies;
   };
@@ -45,7 +44,6 @@ public class FuzzyListGenerator {
       fuzzies.add(new Fuzzy("violet"));
     }
     fuzzies.add(new Fuzzy("gold"));
-
     fuzzies.sort((f1, f2) -> f1.color.compareTo(f2.color));
     return fuzzies;
   };
